@@ -1,7 +1,7 @@
 # luissd
 
 
-i'm luis, i’m 19 years old and currently living in new york. majoring CS at @ NYIT. i’m passionate about solving problems ;)
+i'm luis, i’m 19 years old and currently living in new york. CS at @ NYIT. i’m passionate about solving problems ;)
 
 ---
 
